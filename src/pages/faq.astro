@@ -1,0 +1,351 @@
+---
+import Layout from '../layouts/Layout.astro';
+
+const title = "FAQ - Hospitality Setup Questions | HorecaCraft";
+const description = "Get answers to common questions about HorecaCraft's hospitality setup services. Expert guidance for hotels, restaurants, cafés & QSRs across India.";
+
+const localBusinessSchema = {
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "HorecaCraft",
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.9",
+    "reviewCount": "120"
+  },
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Anjuna",
+    "addressRegion": "Goa",
+    "addressCountry": "India"
+  },
+  "telephone": "+917219370997"
+};
+
+const faqSchema = JSON.stringify({
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What does 'end-to-end hospitality setup' actually mean?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "End-to-end hospitality setup means we handle every single aspect of launching your hospitality business, from initial feasibility studies and market research to final staff training and launch support. Unlike consultants who focus on specific areas, we manage licensing, vendor sourcing, kitchen design, interior setup, staff recruitment, menu development, and ongoing operations guidance. You get one dedicated team managing your entire project timeline, ensuring seamless coordination and eliminating the stress of juggling multiple vendors and service providers."
+      }
+    },
+    {
+      "@type": "Question", 
+      "name": "Can HorecaCraft help with licensing and compliance specifically in Goa?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Absolutely! Goa is our home base, and we have deep expertise in navigating Goa's unique regulatory landscape. We handle FSSAI licensing, trade licenses, fire safety NOCs, liquor licenses, pollution control clearances, and tourism department registrations. Our established relationships with local authorities in North and South Goa enable us to expedite approvals that typically take months. We understand state-specific requirements like CRZ clearances for coastal properties and can guide you through Goa's seasonal licensing considerations for tourism-dependent businesses."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do you help with staff sourcing and training for hospitality businesses?",
+      "acceptedAnswer": {
+        "@type": "Answer", 
+        "text": "Yes, comprehensive staff sourcing and training is a core part of our service. We recruit experienced hospitality professionals including managers, chefs, service staff, housekeeping, and security personnel. Our training programs cover service excellence, food safety protocols, customer interaction standards, and operational procedures specific to your business type. We develop customized SOPs for your establishment and conduct hands-on training sessions. Additionally, we provide ongoing support for performance management and can assist with staff expansion as your business grows."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do I need to be physically present in Goa throughout the entire setup process?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "While your presence is valuable for key decisions and final approvals, you don't need to be in Goa full-time during setup. We handle day-to-day project management, vendor coordination, and regulatory processes on your behalf. We recommend being present for initial planning sessions, mid-project reviews, and the final launch phase. Our team provides regular updates through video calls, progress reports, and photo documentation. For critical milestones like licensing submissions or equipment installations, we can coordinate around your availability to ensure your input on important decisions."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What makes HorecaCraft different from other hospitality consultants?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "HorecaCraft is India's first truly end-to-end hospitality ecosystem. Unlike traditional consultants who focus on single aspects, we manage your entire journey from concept to successful operations. Our unique advantages include a network of 1000+ verified vendors ensuring competitive pricing, established relationships with regulatory authorities for faster approvals, and proven systems developed through 47+ successful projects. We don't just consult – we execute, taking full responsibility for project delivery. Our founders bring 20+ years of combined hospitality experience, and we provide ongoing operational support long after launch."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How long does a typical hospitality setup take with HorecaCraft?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Timeline varies by project complexity, but typical ranges are: small cafés and QSRs (3-4 months), full-service restaurants (4-6 months), boutique hotels and resorts (6-8 months). Our systematic approach often reduces industry-standard timelines by 30-40% through parallel processing of licensing, design, and procurement activities. We provide detailed project timelines during initial consultation, with regular milestone updates. Factors affecting timeline include property readiness, licensing complexity, seasonal considerations in Goa, and scope of interior work required."
+      }
+    },
+    {
+      "@type": "Question", 
+      "name": "What types of hospitality businesses do you specialize in setting up?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "We specialize in the complete spectrum of hospitality businesses: beachside cafés, fine dining restaurants, QSRs and fast-casual concepts, boutique hotels and resorts, backpacker hostels, bars and pubs, villa rentals, and co-working spaces with F&B. Our expertise spans from intimate 20-seat cafés to 50-room resorts. We understand the unique requirements of each segment, from hostel dormitory designs to luxury resort amenities. Our Goa experience includes beachfront properties, hill station retreats, and urban commercial establishments."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do you provide ongoing support after the business launches?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, ongoing support is integral to our service philosophy. Post-launch support includes operations monitoring, staff performance reviews, menu optimization, cost control analysis, and technology upgrades. We provide quarterly business reviews, seasonal planning assistance, and help with expansion or renovation projects. Our support extends to marketing strategy refinement, customer feedback analysis, and compliance updates. Many clients engage us for additional locations or concept diversification. We're committed to your long-term success, not just successful launch."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can you help with renovation and rebranding of existing hospitality businesses?",
+      "acceptedAnswer": {
+        "@type": "Answer", 
+        "text": "Absolutely! Renovation and rebranding is a significant part of our portfolio. We assess existing operations, identify improvement opportunities, and develop comprehensive transformation plans. Services include concept repositioning, interior redesign, menu engineering, staff retraining, and operational system upgrades. We've successfully transformed underperforming properties into profitable ventures, like The Red Palm Baga resort renovation. Our approach minimizes downtime while maximizing impact, often achieving dramatic improvements in customer satisfaction and profitability within months of completion."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What investment range should I expect for different types of hospitality setups?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Investment varies significantly by concept and location. Typical ranges include: small cafés (₹10-25 lakhs), full-service restaurants (₹40-80 lakhs), boutique hotels (₹1.5-4 crores), and resorts (₹2-8 crores). These figures include equipment, interior setup, licensing, and working capital. Goa properties may command premium pricing due to location desirability and regulatory requirements. We provide detailed cost breakdowns during feasibility studies, helping optimize your investment for maximum ROI. Our vendor network often achieves 15-25% cost savings compared to independent sourcing."
+      }
+    }
+  ]
+});
+
+const breadcrumbSchema = JSON.stringify({
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://horecacraft.in"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "FAQ",
+      "item": "https://horecacraft.in/faq"
+    }
+  ]
+});
+---
+
+<Layout title={title} description={description} schema={`${JSON.stringify(localBusinessSchema)},${faqSchema},${breadcrumbSchema}`} canonical="https://horecacraft.in/faq">
+  <!-- Hero Section -->
+  <section class="pt-20 pb-16 bg-gradient-to-br from-rich-black via-gray-900 to-rich-black relative overflow-hidden">
+    <div class="absolute inset-0 opacity-20">
+      <div class="absolute top-1/4 left-1/4 w-96 h-96 bg-deep-red rounded-full filter blur-3xl animate-pulse-slow"></div>
+      <div class="absolute bottom-1/4 right-1/4 w-96 h-96 bg-blue-500 rounded-full filter blur-3xl animate-pulse-slow" style="animation-delay: 1s;"></div>
+    </div>
+    
+    <div class="relative z-10 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <div class="scroll-animate">
+        <h1 class="text-4xl md:text-5xl font-bold text-white mb-6 leading-tight">
+          Frequently Asked <span class="text-transparent bg-clip-text bg-gradient-to-r from-deep-red to-red-400">Questions</span>
+        </h1>
+        
+        <p class="text-xl text-gray-300 mb-8">
+          Get answers to common questions about HorecaCraft's end-to-end hospitality setup services
+        </p>
+        
+        <div class="inline-flex items-center bg-white/10 backdrop-blur-md rounded-full px-6 py-3">
+          <svg class="w-5 h-5 text-white mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8.228 9c.549-1.165 2.03-2 3.772-2 2.21 0 4 1.343 4 3 0 1.4-1.278 2.575-3.006 2.907-.542.104-.994.54-.994 1.093m0 3h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+          </svg>
+          <span class="text-white font-semibold">Expert Answers from 47+ Projects</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Section -->
+  <section class="py-20 bg-white">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="space-y-6">
+        <!-- FAQ 1 -->
+        <div class="bg-gray-50 rounded-2xl overflow-hidden scroll-animate">
+          <button class="faq-trigger w-full px-8 py-6 text-left flex items-center justify-between hover:bg-gray-100 transition-colors">
+            <h3 class="text-lg font-semibold text-rich-black pr-4">What does 'end-to-end hospitality setup' actually mean?</h3>
+            <svg class="w-6 h-6 text-gray-500 transform transition-transform faq-icon flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+            </svg>
+          </button>
+          <div class="faq-content hidden px-8 pb-6">
+            <p class="text-gray-600 leading-relaxed">End-to-end hospitality setup means we handle every single aspect of launching your hospitality business, from initial feasibility studies and market research to final staff training and launch support. Unlike consultants who focus on specific areas, we manage licensing, vendor sourcing, kitchen design, interior setup, staff recruitment, menu development, and ongoing operations guidance. You get one dedicated team managing your entire project timeline, ensuring seamless coordination and eliminating the stress of juggling multiple vendors and service providers.</p>
+          </div>
+        </div>
+
+        <!-- FAQ 2 -->
+        <div class="bg-gray-50 rounded-2xl overflow-hidden scroll-animate">
+          <button class="faq-trigger w-full px-8 py-6 text-left flex items-center justify-between hover:bg-gray-100 transition-colors">
+            <h3 class="text-lg font-semibold text-rich-black pr-4">Can HorecaCraft help with licensing and compliance specifically in Goa?</h3>
+            <svg class="w-6 h-6 text-gray-500 transform transition-transform faq-icon flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+            </svg>
+          </button>
+          <div class="faq-content hidden px-8 pb-6">
+            <p class="text-gray-600 leading-relaxed">Absolutely! Goa is our home base, and we have deep expertise in navigating Goa's unique regulatory landscape. We handle FSSAI licensing, trade licenses, fire safety NOCs, liquor licenses, pollution control clearances, and tourism department registrations. Our established relationships with local authorities in North and South Goa enable us to expedite approvals that typically take months. We understand state-specific requirements like CRZ clearances for coastal properties and can guide you through Goa's seasonal licensing considerations for tourism-dependent businesses.</p>
+          </div>
+        </div>
+
+        <!-- FAQ 3 -->
+        <div class="bg-gray-50 rounded-2xl overflow-hidden scroll-animate">
+          <button class="faq-trigger w-full px-8 py-6 text-left flex items-center justify-between hover:bg-gray-100 transition-colors">
+            <h3 class="text-lg font-semibold text-rich-black pr-4">Do you help with staff sourcing and training for hospitality businesses?</h3>
+            <svg class="w-6 h-6 text-gray-500 transform transition-transform faq-icon flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+            </svg>
+          </button>
+          <div class="faq-content hidden px-8 pb-6">
+            <p class="text-gray-600 leading-relaxed">Yes, comprehensive staff sourcing and training is a core part of our service. We recruit experienced hospitality professionals including managers, chefs, service staff, housekeeping, and security personnel. Our training programs cover service excellence, food safety protocols, customer interaction standards, and operational procedures specific to your business type. We develop customized SOPs for your establishment and conduct hands-on training sessions. Additionally, we provide ongoing support for performance management and can assist with staff expansion as your business grows.</p>
+          </div>
+        </div>
+
+        <!-- FAQ 4 -->
+        <div class="bg-gray-50 rounded-2xl overflow-hidden scroll-animate">
+          <button class="faq-trigger w-full px-8 py-6 text-left flex items-center justify-between hover:bg-gray-100 transition-colors">
+            <h3 class="text-lg font-semibold text-rich-black pr-4">Do I need to be physically present in Goa throughout the entire setup process?</h3>
+            <svg class="w-6 h-6 text-gray-500 transform transition-transform faq-icon flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+            </svg>
+          </button>
+          <div class="faq-content hidden px-8 pb-6">
+            <p class="text-gray-600 leading-relaxed">While your presence is valuable for key decisions and final approvals, you don't need to be in Goa full-time during setup. We handle day-to-day project management, vendor coordination, and regulatory processes on your behalf. We recommend being present for initial planning sessions, mid-project reviews, and the final launch phase. Our team provides regular updates through video calls, progress reports, and photo documentation. For critical milestones like licensing submissions or equipment installations, we can coordinate around your availability to ensure your input on important decisions.</p>
+          </div>
+        </div>
+
+        <!-- FAQ 5 -->
+        <div class="bg-gray-50 rounded-2xl overflow-hidden scroll-animate">
+          <button class="faq-trigger w-full px-8 py-6 text-left flex items-center justify-between hover:bg-gray-100 transition-colors">
+            <h3 class="text-lg font-semibold text-rich-black pr-4">What makes HorecaCraft different from other hospitality consultants?</h3>
+            <svg class="w-6 h-6 text-gray-500 transform transition-transform faq-icon flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+            </svg>
+          </button>
+          <div class="faq-content hidden px-8 pb-6">
+            <p class="text-gray-600 leading-relaxed">HorecaCraft is India's first truly end-to-end hospitality ecosystem. Unlike traditional consultants who focus on single aspects, we manage your entire journey from concept to successful operations. Our unique advantages include a network of 1000+ verified vendors ensuring competitive pricing, established relationships with regulatory authorities for faster approvals, and proven systems developed through 47+ successful projects. We don't just consult – we execute, taking full responsibility for project delivery. Our founders bring 20+ years of combined hospitality experience, and we provide ongoing operational support long after launch.</p>
+          </div>
+        </div>
+
+        <!-- FAQ 6 -->
+        <div class="bg-gray-50 rounded-2xl overflow-hidden scroll-animate">
+          <button class="faq-trigger w-full px-8 py-6 text-left flex items-center justify-between hover:bg-gray-100 transition-colors">
+            <h3 class="text-lg font-semibold text-rich-black pr-4">How long does a typical hospitality setup take with HorecaCraft?</h3>
+            <svg class="w-6 h-6 text-gray-500 transform transition-transform faq-icon flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+            </svg>
+          </button>
+          <div class="faq-content hidden px-8 pb-6">
+            <p class="text-gray-600 leading-relaxed">Timeline varies by project complexity, but typical ranges are: small cafés and QSRs (3-4 months), full-service restaurants (4-6 months), boutique hotels and resorts (6-8 months). Our systematic approach often reduces industry-standard timelines by 30-40% through parallel processing of licensing, design, and procurement activities. We provide detailed project timelines during initial consultation, with regular milestone updates. Factors affecting timeline include property readiness, licensing complexity, seasonal considerations in Goa, and scope of interior work required.</p>
+          </div>
+        </div>
+
+        <!-- FAQ 7 -->
+        <div class="bg-gray-50 rounded-2xl overflow-hidden scroll-animate">
+          <button class="faq-trigger w-full px-8 py-6 text-left flex items-center justify-between hover:bg-gray-100 transition-colors">
+            <h3 class="text-lg font-semibold text-rich-black pr-4">What types of hospitality businesses do you specialize in setting up?</h3>
+            <svg class="w-6 h-6 text-gray-500 transform transition-transform faq-icon flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+            </svg>
+          </button>
+          <div class="faq-content hidden px-8 pb-6">
+            <p class="text-gray-600 leading-relaxed">We specialize in the complete spectrum of hospitality businesses: beachside cafés, fine dining restaurants, QSRs and fast-casual concepts, boutique hotels and resorts, backpacker hostels, bars and pubs, villa rentals, and co-working spaces with F&B. Our expertise spans from intimate 20-seat cafés to 50-room resorts. We understand the unique requirements of each segment, from hostel dormitory designs to luxury resort amenities. Our Goa experience includes beachfront properties, hill station retreats, and urban commercial establishments.</p>
+          </div>
+        </div>
+
+        <!-- FAQ 8 -->
+        <div class="bg-gray-50 rounded-2xl overflow-hidden scroll-animate">
+          <button class="faq-trigger w-full px-8 py-6 text-left flex items-center justify-between hover:bg-gray-100 transition-colors">
+            <h3 class="text-lg font-semibold text-rich-black pr-4">Do you provide ongoing support after the business launches?</h3>
+            <svg class="w-6 h-6 text-gray-500 transform transition-transform faq-icon flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+            </svg>
+          </button>
+          <div class="faq-content hidden px-8 pb-6">
+            <p class="text-gray-600 leading-relaxed">Yes, ongoing support is integral to our service philosophy. Post-launch support includes operations monitoring, staff performance reviews, menu optimization, cost control analysis, and technology upgrades. We provide quarterly business reviews, seasonal planning assistance, and help with expansion or renovation projects. Our support extends to marketing strategy refinement, customer feedback analysis, and compliance updates. Many clients engage us for additional locations or concept diversification. We're committed to your long-term success, not just successful launch.</p>
+          </div>
+        </div>
+
+        <!-- FAQ 9 -->
+        <div class="bg-gray-50 rounded-2xl overflow-hidden scroll-animate">
+          <button class="faq-trigger w-full px-8 py-6 text-left flex items-center justify-between hover:bg-gray-100 transition-colors">
+            <h3 class="text-lg font-semibold text-rich-black pr-4">Can you help with renovation and rebranding of existing hospitality businesses?</h3>
+            <svg class="w-6 h-6 text-gray-500 transform transition-transform faq-icon flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+            </svg>
+          </button>
+          <div class="faq-content hidden px-8 pb-6">
+            <p class="text-gray-600 leading-relaxed">Absolutely! Renovation and rebranding is a significant part of our portfolio. We assess existing operations, identify improvement opportunities, and develop comprehensive transformation plans. Services include concept repositioning, interior redesign, menu engineering, staff retraining, and operational system upgrades. We've successfully transformed underperforming properties into profitable ventures, like The Red Palm Baga resort renovation. Our approach minimizes downtime while maximizing impact, often achieving dramatic improvements in customer satisfaction and profitability within months of completion.</p>
+          </div>
+        </div>
+
+        <!-- FAQ 10 -->
+        <div class="bg-gray-50 rounded-2xl overflow-hidden scroll-animate">
+          <button class="faq-trigger w-full px-8 py-6 text-left flex items-center justify-between hover:bg-gray-100 transition-colors">
+            <h3 class="text-lg font-semibold text-rich-black pr-4">What investment range should I expect for different types of hospitality setups?</h3>
+            <svg class="w-6 h-6 text-gray-500 transform transition-transform faq-icon flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+            </svg>
+          </button>
+          <div class="faq-content hidden px-8 pb-6">
+            <p class="text-gray-600 leading-relaxed">Investment varies significantly by concept and location. Typical ranges include: small cafés (₹10-25 lakhs), full-service restaurants (₹40-80 lakhs), boutique hotels (₹1.5-4 crores), and resorts (₹2-8 crores). These figures include equipment, interior setup, licensing, and working capital. Goa properties may command premium pricing due to location desirability and regulatory requirements. We provide detailed cost breakdowns during feasibility studies, helping optimize your investment for maximum ROI. Our vendor network often achieves 15-25% cost savings compared to independent sourcing.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- CTA Section -->
+      <div class="mt-16 text-center scroll-animate">
+        <div class="bg-gradient-to-r from-rich-black to-gray-900 rounded-3xl p-12 text-white">
+          <h2 class="text-3xl md:text-4xl font-bold mb-6">
+            Still Have <span class="text-transparent bg-clip-text bg-gradient-to-r from-deep-red to-red-400">Questions?</span>
+          </h2>
+          <p class="text-xl text-gray-300 mb-8 max-w-2xl mx-auto">
+            Our hospitality experts are ready to provide personalized answers for your specific project needs
+          </p>
+          
+          <div class="flex flex-col sm:flex-row gap-6 justify-center items-center">
+            <a href="/start-setup" class="bg-gradient-to-r from-deep-red to-red-600 text-white px-10 py-4 rounded-full font-semibold text-lg hover:from-red-600 hover:to-red-700 transform hover:scale-105 transition-all duration-300 shadow-xl">
+              Start Your Setup
+            </a>
+            <a href="https://wa.me/917219370997" target="_blank" rel="noopener" class="glass-dark text-white px-10 py-4 rounded-full font-semibold text-lg hover:bg-white/20 transform hover:scale-105 transition-all duration-300">
+              Chat with HorecaCraft
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Related Links -->
+      <div class="mt-12 text-center scroll-animate">
+        <h3 class="text-xl font-bold text-rich-black mb-6">Explore More</h3>
+        <div class="flex flex-wrap justify-center gap-4">
+          <a href="/services" class="bg-gray-100 text-gray-700 px-6 py-3 rounded-full hover:bg-gray-200 transition-colors">Our Services</a>
+          <a href="/projects" class="bg-gray-100 text-gray-700 px-6 py-3 rounded-full hover:bg-gray-200 transition-colors">Success Stories</a>
+          <a href="/founders" class="bg-gray-100 text-gray-700 px-6 py-3 rounded-full hover:bg-gray-200 transition-colors">Meet Our Founders</a>
+          <a href="/vendor-onboarding" class="bg-gray-100 text-gray-700 px-6 py-3 rounded-full hover:bg-gray-200 transition-colors">Join as Vendor</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</Layout>
+
+<script>
+  // FAQ functionality
+  document.querySelectorAll('.faq-trigger').forEach(trigger => {
+    trigger.addEventListener('click', function() {
+      const content = this.nextElementSibling;
+      const icon = this.querySelector('.faq-icon');
+      
+      // Close other FAQs
+      document.querySelectorAll('.faq-content').forEach(item => {
+        if (item !== content) {
+          item.classList.add('hidden');
+          item.previousElementSibling.querySelector('.faq-icon').style.transform = 'rotate(0deg)';
+        }
+      });
+      
+      // Toggle current FAQ
+      content.classList.toggle('hidden');
+      const isOpen = !content.classList.contains('hidden');
+      icon.style.transform = isOpen ? 'rotate(180deg)' : 'rotate(0deg)';
+    });
+  });
+</script>

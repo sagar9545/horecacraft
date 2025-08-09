@@ -1,0 +1,618 @@
+---
+import Layout from '../layouts/Layout.astro';
+
+const title = "Hospitality Setup Services | Hotels, Restaurants & Cafés";
+const description = "Complete hospitality setup services for hotels, restaurants, cafés & QSRs. Expert licensing, vendor sourcing, kitchen design, staff training & launch support.";
+
+const localBusinessSchema = {
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "HorecaCraft Hospitality Setup Services",
+  "description": description,
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Anjuna",
+    "addressRegion": "Goa",
+    "addressCountry": "India"
+  },
+  "telephone": "+917219370997",
+  "areaServed": "India",
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.9",
+    "reviewCount": "120"
+  },
+  "serviceType": [
+    "Hospitality Setup",
+    "Restaurant Licensing",
+    "Kitchen Design",
+    "Hotel Setup",
+    "Café Setup",
+    "QSR Setup",
+    "Bar Setup",
+    "Resort Setup",
+    "Hostel Setup",
+    "Villa Setup"
+  ],
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Hospitality Setup Services",
+    "itemListElement": [
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Feasibility Planning & Business Strategy",
+          "description": "Comprehensive market analysis, business planning, and feasibility studies for hospitality ventures"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Licensing, Compliance & Registrations",
+          "description": "Complete assistance with FSSAI, liquor licenses, fire NOC, pollution clearance, and regulatory approvals"
+        }
+      }
+    ]
+  },
+};
+
+const schema = JSON.stringify(localBusinessSchema);
+
+const breadcrumbSchema = JSON.stringify({
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://horecacraft.in"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Services",
+      "item": "https://horecacraft.in/services"
+    }
+  ]
+});
+---
+
+<Layout title={title} description={description} schema={`${schema},${breadcrumbSchema}`} canonical="https://horecacraft.in/services">
+  <!-- Hero Section -->
+  <section class="pt-20 pb-16 bg-gradient-to-br from-rich-black via-gray-900 to-rich-black relative overflow-hidden">
+    <div class="absolute inset-0 opacity-20">
+      <div class="absolute top-1/4 left-1/4 w-96 h-96 bg-deep-red rounded-full filter blur-3xl animate-pulse-slow"></div>
+      <div class="absolute bottom-1/4 right-1/4 w-96 h-96 bg-blue-500 rounded-full filter blur-3xl animate-pulse-slow" style="animation-delay: 1s;"></div>
+    </div>
+    
+    <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <div class="scroll-animate">
+        <h1 class="text-4xl md:text-6xl font-bold text-white mb-6 leading-tight">
+          End-to-End <span class="text-transparent bg-clip-text bg-gradient-to-r from-deep-red to-red-400">Hospitality Setup</span><br>
+          Services
+        </h1>
+        
+        <p class="text-xl md:text-2xl text-gray-300 mb-8 max-w-4xl mx-auto">
+          Complete setup solutions for Hotels, Villas, Resorts, Hostels, Restaurants, QSRs, Bars, and Cafés across India
+        </p>
+        
+        <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
+          <a href="/start-setup" class="bg-gradient-to-r from-deep-red to-red-600 text-white px-8 py-4 rounded-full font-semibold text-lg hover:from-red-600 hover:to-red-700 transform hover:scale-105 transition-all duration-300 shadow-lg">
+            Start Your Setup
+          </a>
+          <a href="https://wa.me/917219370997" target="_blank" rel="noopener" class="glass text-white px-8 py-4 rounded-full font-semibold text-lg hover:bg-white/20 transform hover:scale-105 transition-all duration-300">
+            Consult Expert
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+  <!-- Services Section -->
+  <section class="py-20 bg-gray-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-16 scroll-animate">
+        <h2 class="text-3xl md:text-4xl font-bold text-rich-black mb-4">
+          10 Core Hospitality Setup Services
+        </h2>
+        <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+          From concept to launch, we provide comprehensive solutions for every aspect of your hospitality business
+        </p>
+      </div>
+      
+      <!-- Service 1: Feasibility Planning -->
+      <div class="mb-20 scroll-animate">
+        <div class="bg-white rounded-3xl shadow-xl overflow-hidden">
+          <div class="lg:flex">
+            <div class="lg:w-1/3 bg-gradient-to-br from-blue-500 to-blue-600 p-8 lg:p-12 flex items-center justify-center">
+              <div class="text-center">
+                <div class="w-24 h-24 bg-white/20 rounded-3xl flex items-center justify-center mx-auto mb-6">
+                  <svg class="w-12 h-12 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"></path>
+                  </svg>
+                </div>
+                <h3 class="text-2xl font-bold text-white">Feasibility Planning & Business Strategy</h3>
+              </div>
+            </div>
+            <div class="lg:w-2/3 p-8 lg:p-12">
+              <p class="text-gray-600 text-lg mb-6">
+                Launch your hospitality venture with confidence through our comprehensive feasibility planning and strategic business development services. We conduct thorough market analysis, financial projections, and competitive assessments to ensure your project's success from day one.
+              </p>
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div>
+                  <h4 class="font-bold text-rich-black mb-3">Market Analysis & Research</h4>
+                  <ul class="space-y-2 text-gray-600">
+                    <li class="flex items-start"><span class="text-green-500 mr-2">✓</span>Target audience identification and demographics</li>
+                    <li class="flex items-start"><span class="text-green-500 mr-2">✓</span>Competitor analysis and market positioning</li>
+                    <li class="flex items-start"><span class="text-green-500 mr-2">✓</span>Location feasibility and accessibility studies</li>
+                    <li class="flex items-start"><span class="text-green-500 mr-2">✓</span>Market trends and demand forecasting</li>
+                  </ul>
+                </div>
+                <div>
+                  <h4 class="font-bold text-rich-black mb-3">Financial Planning & Projections</h4>
+                  <ul class="space-y-2 text-gray-600">
+                    <li class="flex items-start"><span class="text-green-500 mr-2">✓</span>Investment requirement analysis</li>
+                    <li class="flex items-start"><span class="text-green-500 mr-2">✓</span>Revenue projections and break-even analysis</li>
+                    <li class="flex items-start"><span class="text-green-500 mr-2">✓</span>Cash flow management strategies</li>
+                    <li class="flex items-start"><span class="text-green-500 mr-2">✓</span>ROI calculations and payback period</li>
+                  </ul>
+                </div>
+              </div>
+              <p class="text-gray-600 mt-6">
+                Our expert consultants leverage 20+ years of hospitality experience to develop robust business strategies that minimize risks and maximize profitability. We help you make informed decisions about property selection, concept development, target market positioning, and investment planning. Whether you're opening a boutique hotel in Goa, a QSR in Mumbai, or a resort in Kerala, our feasibility studies provide the foundation for sustainable success in India's competitive hospitality market.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Service 2: Licensing & Compliance -->
+      <div class="mb-20 scroll-animate">
+        <div class="bg-white rounded-3xl shadow-xl overflow-hidden">
+          <div class="lg:flex lg:flex-row-reverse">
+            <div class="lg:w-1/3 bg-gradient-to-br from-green-500 to-green-600 p-8 lg:p-12 flex items-center justify-center">
+              <div class="text-center">
+                <div class="w-24 h-24 bg-white/20 rounded-3xl flex items-center justify-center mx-auto mb-6">
+                  <svg class="w-12 h-12 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path>
+                  </svg>
+                </div>
+                <h3 class="text-2xl font-bold text-white">Licensing, Compliance & Registrations</h3>
+              </div>
+            </div>
+            <div class="lg:w-2/3 p-8 lg:p-12">
+              <p class="text-gray-600 text-lg mb-6">
+                Navigate India's complex regulatory landscape with ease. Our licensing and compliance experts handle all legal requirements, ensuring your hospitality business operates within the framework of Indian laws and regulations from the very beginning.
+              </p>
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div>
+                  <h4 class="font-bold text-rich-black mb-3">Essential Business Licenses</h4>
+                  <ul class="space-y-2 text-gray-600">
+                    <li class="flex items-start"><span class="text-green-500 mr-2">✓</span>FSSAI license and food safety compliance</li>
+                    <li class="flex items-start"><span class="text-green-500 mr-2">✓</span>Liquor license and excise permissions</li>
+                    <li class="flex items-start"><span class="text-green-500 mr-2">✓</span>Trade license and municipal approvals</li>
+                    <li class="flex items-start"><span class="text-green-500 mr-2">✓</span>GST registration and tax compliance</li>
+                  </ul>
+                </div>
+                <div>
+                  <h4 class="font-bold text-rich-black mb-3">Safety & Environmental Clearances</h4>
+                  <ul class="space-y-2 text-gray-600">
+                    <li class="flex items-start"><span class="text-green-500 mr-2">✓</span>Fire safety NOC and emergency protocols</li>
+                    <li class="flex items-start"><span class="text-green-500 mr-2">✓</span>Pollution control board clearances</li>
+                    <li class="flex items-start"><span class="text-green-500 mr-2">✓</span>Health department permissions</li>
+                    <li class="flex items-start"><span class="text-green-500 mr-2">✓</span>Entertainment and music licenses</li>
+                  </ul>
+                </div>
+              </div>
+              <p class="text-gray-600 mt-6">
+                With our deep understanding of state-specific regulations across India, we streamline the licensing process that typically takes months into weeks. Our team maintains relationships with regulatory authorities in major hospitality destinations including Goa, Karnataka, Maharashtra, Kerala, Rajasthan, and Delhi. We ensure 100% compliance with food safety standards, fire safety norms, labor laws, and environmental regulations. From obtaining CTO (Consent to Operate) permits to managing ongoing compliance audits, we handle all regulatory aspects so you can focus on building your hospitality business.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Service 3: Vendor & Equipment Sourcing -->
+      <div class="mb-20 scroll-animate">
+        <div class="bg-white rounded-3xl shadow-xl overflow-hidden">
+          <div class="lg:flex">
+            <div class="lg:w-1/3 bg-gradient-to-br from-purple-500 to-purple-600 p-8 lg:p-12 flex items-center justify-center">
+              <div class="text-center">
+                <div class="w-24 h-24 bg-white/20 rounded-3xl flex items-center justify-center mx-auto mb-6">
+                  <svg class="w-12 h-12 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 8h14M5 8a2 2 0 110-4h1.586a1 1 0 01.707.293L10 7.586A1 1 0 0010.414 8H19a2 2 0 110 4H5a2 2 0 110-4z"></path>
+                  </svg>
+                </div>
+                <h3 class="text-2xl font-bold text-white">Vendor & Equipment Sourcing</h3>
+              </div>
+            </div>
+            <div class="lg:w-2/3 p-8 lg:p-12">
+              <p class="text-gray-600 text-lg mb-6">
+                Access our extensive network of 1000+ verified vendors and suppliers across India. We source the best equipment, furniture, technology, and services at competitive prices, ensuring quality and reliability for your hospitality setup.
+              </p>
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div>
+                  <h4 class="font-bold text-rich-black mb-3">Kitchen & Food Service Equipment</h4>
+                  <ul class="space-y-2 text-gray-600">
+                    <li class="flex items-start"><span class="text-green-500 mr-2">✓</span>Commercial kitchen equipment and appliances</li>
+                    <li class="flex items-start"><span class="text-green-500 mr-2">✓</span>Refrigeration and food storage solutions</li>
+                    <li class="flex items-start"><span class="text-green-500 mr-2">✓</span>Dishwashing and sanitization systems</li>
+                    <li class="flex items-start"><span class="text-green-500 mr-2">✓</span>Servingware, crockery, and cutlery</li>
+                  </ul>
+                </div>
+                <div>
+                  <h4 class="font-bold text-rich-black mb-3">Furniture & Technology Solutions</h4>
+                  <ul class="space-y-2 text-gray-600">
+                    <li class="flex items-start"><span class="text-green-500 mr-2">✓</span>Restaurant and hotel furniture sourcing</li>
+                    <li class="flex items-start"><span class="text-green-500 mr-2">✓</span>POS systems and payment gateways</li>
+                    <li class="flex items-start"><span class="text-green-500 mr-2">✓</span>Audio-visual and entertainment systems</li>
+                    <li class="flex items-start"><span class="text-green-500 mr-2">✓</span>Security and surveillance equipment</li>
+                  </ul>
+                </div>
+              </div>
+              <p class="text-gray-600 mt-6">
+                Our vendor network spans across all major cities and includes top manufacturers, authorized dealers, and specialized suppliers for the hospitality industry. We negotiate bulk pricing, extended warranties, and favorable payment terms on your behalf. Quality assurance is our priority – every vendor undergoes rigorous verification for product quality, delivery timelines, and after-sales service. Whether you need imported Italian coffee machines for your café, energy-efficient refrigeration for your QSR, or custom furniture for your boutique hotel, we source it all while staying within your budget and timeline. Our procurement process includes vendor comparison, quality checks, and coordinated delivery to ensure seamless setup.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Service 4: Kitchen, Bar & Interior Setup -->
+      <div class="mb-20 scroll-animate">
+        <div class="bg-white rounded-3xl shadow-xl overflow-hidden">
+          <div class="lg:flex lg:flex-row-reverse">
+            <div class="lg:w-1/3 bg-gradient-to-br from-orange-500 to-orange-600 p-8 lg:p-12 flex items-center justify-center">
+              <div class="text-center">
+                <div class="w-24 h-24 bg-white/20 rounded-3xl flex items-center justify-center mx-auto mb-6">
+                  <svg class="w-12 h-12 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"></path>
+                  </svg>
+                </div>
+                <h3 class="text-2xl font-bold text-white">Kitchen, Bar & Interior Setup</h3>
+              </div>
+            </div>
+            <div class="lg:w-2/3 p-8 lg:p-12">
+              <p class="text-gray-600 text-lg mb-6">
+                Create functional and aesthetically pleasing spaces that enhance operational efficiency and guest experience. Our design and setup services combine practicality with style, ensuring your hospitality venue operates smoothly while creating memorable impressions.
+              </p>
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div>
+                  <h4 class="font-bold text-rich-black mb-3">Commercial Kitchen Design</h4>
+                  <ul class="space-y-2 text-gray-600">
+                    <li class="flex items-start"><span class="text-green-500 mr-2">✓</span>Workflow optimization and space planning</li>
+                    <li class="flex items-start"><span class="text-green-500 mr-2">✓</span>Equipment layout and ventilation design</li>
+                    <li class="flex items-start"><span class="text-green-500 mr-2">✓</span>Food safety and hygiene compliance</li>
+                    <li class="flex items-start"><span class="text-green-500 mr-2">✓</span>Storage solutions and inventory management</li>
+                  </ul>
+                </div>
+                <div>
+                  <h4 class="font-bold text-rich-black mb-3">Bar & Interior Design</h4>
+                  <ul class="space-y-2 text-gray-600">
+                    <li class="flex items-start"><span class="text-green-500 mr-2">✓</span>Bar layout and cocktail station setup</li>
+                    <li class="flex items-start"><span class="text-green-500 mr-2">✓</span>Dining area and guest space design</li>
+                    <li class="flex items-start"><span class="text-green-500 mr-2">✓</span>Lighting design and ambiance creation</li>
+                    <li class="flex items-start"><span class="text-green-500 mr-2">✓</span>Theme-based interior and decor elements</li>
+                  </ul>
+                </div>
+              </div>
+              <p class="text-gray-600 mt-6">
+                Our experienced designers and project managers create spaces that maximize operational efficiency while delivering exceptional guest experiences. We handle everything from architectural planning and electrical layouts to plumbing, HVAC systems, and aesthetic finishing. Our kitchen designs follow international standards for food safety, workflow efficiency, and equipment accessibility. Bar setups include proper refrigeration, storage, and service areas optimized for speed and quality. Interior designs reflect your brand identity while ensuring comfort, accessibility, and compliance with safety regulations. We coordinate with contractors, manage timelines, and ensure quality control throughout the setup process, delivering turn-key spaces ready for operations.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Service 5: Staff Hiring & SOP Creation -->
+      <div class="mb-20 scroll-animate">
+        <div class="bg-white rounded-3xl shadow-xl overflow-hidden">
+          <div class="lg:flex">
+            <div class="lg:w-1/3 bg-gradient-to-br from-teal-500 to-teal-600 p-8 lg:p-12 flex items-center justify-center">
+              <div class="text-center">
+                <div class="w-24 h-24 bg-white/20 rounded-3xl flex items-center justify-center mx-auto mb-6">
+                  <svg class="w-12 h-12 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"></path>
+                  </svg>
+                </div>
+                <h3 class="text-2xl font-bold text-white">Staff Hiring & SOP Creation</h3>
+              </div>
+            </div>
+            <div class="lg:w-2/3 p-8 lg:p-12">
+              <p class="text-gray-600 text-lg mb-6">
+                Build a skilled and efficient team with our comprehensive staff recruitment and standard operating procedures development. We help you hire the right talent and establish clear operational guidelines for consistent service excellence.
+              </p>
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div>
+                  <h4 class="font-bold text-rich-black mb-3">Recruitment & Team Building</h4>
+                  <ul class="space-y-2 text-gray-600">
+                    <li class="flex items-start"><span class="text-green-500 mr-2">✓</span>Job description creation and role definition</li>
+                    <li class="flex items-start"><span class="text-green-500 mr-2">✓</span>Candidate sourcing and screening process</li>
+                    <li class="flex items-start"><span class="text-green-500 mr-2">✓</span>Interview coordination and selection support</li>
+                    <li class="flex items-start"><span class="text-green-500 mr-2">✓</span>Background verification and documentation</li>
+                  </ul>
+                </div>
+                <div>
+                  <h4 class="font-bold text-rich-black mb-3">Training & SOP Development</h4>
+                  <ul class="space-y-2 text-gray-600">
+                    <li class="flex items-start"><span class="text-green-500 mr-2">✓</span>Customized training programs and modules</li>
+                    <li class="flex items-start"><span class="text-green-500 mr-2">✓</span>Service standards and quality protocols</li>
+                    <li class="flex items-start"><span class="text-green-500 mr-2">✓</span>Food safety and hygiene training</li>
+                    <li class="flex items-start"><span class="text-green-500 mr-2">✓</span>Performance evaluation systems</li>
+                  </ul>
+                </div>
+              </div>
+              <p class="text-gray-600 mt-6">
+                Our recruitment specialists understand the unique staffing requirements of different hospitality segments. We source experienced professionals for management roles, skilled workers for kitchen and bar operations, and service staff trained in hospitality excellence. Our comprehensive SOPs cover every aspect of operations including guest interaction protocols, food preparation standards, cleaning procedures, emergency responses, and cash handling. Training programs are designed to ensure consistent service delivery, food safety compliance, and brand standard maintenance. We provide detailed operational manuals, conduct staff training sessions, and establish performance monitoring systems that help maintain service quality and operational efficiency long after the initial setup.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Additional services continue in similar format... -->
+      <!-- For brevity, I'll add the remaining services with shorter content -->
+      
+      <!-- Service 6: Menu Planning & Brand Identity -->
+      <div class="mb-20 scroll-animate">
+        <div class="bg-white rounded-3xl shadow-xl overflow-hidden">
+          <div class="lg:flex lg:flex-row-reverse">
+            <div class="lg:w-1/3 bg-gradient-to-br from-pink-500 to-pink-600 p-8 lg:p-12 flex items-center justify-center">
+              <div class="text-center">
+                <div class="w-24 h-24 bg-white/20 rounded-3xl flex items-center justify-center mx-auto mb-6">
+                  <svg class="w-12 h-12 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 7h.01M7 3h5c.512 0 1.024.195 1.414.586l7 7a2 2 0 010 2.828l-7 7a2 2 0 01-2.828 0l-7-7A1.994 1.994 0 013 12V7a4 4 0 014-4z"></path>
+                  </svg>
+                </div>
+                <h3 class="text-2xl font-bold text-white">Menu Planning & Brand Identity</h3>
+              </div>
+            </div>
+            <div class="lg:w-2/3 p-8 lg:p-12">
+              <p class="text-gray-600 text-lg mb-6">
+                Develop compelling menus and establish strong brand identity that resonates with your target audience. Our experts create memorable dining experiences through strategic menu development, pricing optimization, and comprehensive brand design.
+              </p>
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div>
+                  <h4 class="font-bold text-rich-black mb-3">Menu Development & Engineering</h4>
+                  <ul class="space-y-2 text-gray-600">
+                    <li class="flex items-start"><span class="text-green-500 mr-2">✓</span>Recipe development and standardization</li>
+                    <li class="flex items-start"><span class="text-green-500 mr-2">✓</span>Cost analysis and pricing strategies</li>
+                    <li class="flex items-start"><span class="text-green-500 mr-2">✓</span>Nutritional analysis and allergen management</li>
+                    <li class="flex items-start"><span class="text-green-500 mr-2">✓</span>Seasonal menu planning and variations</li>
+                  </ul>
+                </div>
+                <div>
+                  <h4 class="font-bold text-rich-black mb-3">Brand Design & Marketing</h4>
+                  <ul class="space-y-2 text-gray-600">
+                    <li class="flex items-start"><span class="text-green-500 mr-2">✓</span>Logo design and visual identity creation</li>
+                    <li class="flex items-start"><span class="text-green-500 mr-2">✓</span>Menu design and print materials</li>
+                    <li class="flex items-start"><span class="text-green-500 mr-2">✓</span>Digital marketing and social media setup</li>
+                    <li class="flex items-start"><span class="text-green-500 mr-2">✓</span>Website development and online presence</li>
+                  </ul>
+                </div>
+              </div>
+              <p class="text-gray-600 mt-6">
+                Our culinary consultants and brand specialists work together to create cohesive experiences that drive customer loyalty and profitability. Menu engineering focuses on optimizing ingredient costs, portion sizes, and pricing strategies while maintaining quality and appeal. Brand development encompasses everything from logo design and color schemes to marketing collaterals and digital presence. We ensure your brand story connects with customers and differentiates your establishment in the competitive hospitality market.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Service 7-10 would continue in similar format... -->
+      <!-- For space efficiency, I'll list the remaining services briefly -->
+      
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-16">
+        <div class="bg-white rounded-2xl p-8 shadow-lg scroll-animate">
+          <div class="w-16 h-16 bg-gradient-to-br from-indigo-500 to-indigo-600 rounded-2xl flex items-center justify-center mb-6">
+            <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path>
+            </svg>
+          </div>
+          <h3 class="text-xl font-bold text-rich-black mb-4">Launch Support & Operations Guidance</h3>
+          <p class="text-gray-600">Complete support during your grand opening including soft launch planning, marketing campaigns, operations monitoring, and initial customer feedback management.</p>
+        </div>
+        
+        <div class="bg-white rounded-2xl p-8 shadow-lg scroll-animate">
+          <div class="w-16 h-16 bg-gradient-to-br from-yellow-500 to-yellow-600 rounded-2xl flex items-center justify-center mb-6">
+            <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M18.364 5.636l-3.536 3.536m0 5.656l3.536 3.536M9.172 9.172L5.636 5.636m3.536 9.192L5.636 18.364M12 12h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+            </svg>
+          </div>
+          <h3 class="text-xl font-bold text-rich-black mb-4">Ongoing Operations Support</h3>
+          <p class="text-gray-600">Continuous support for operational excellence including performance monitoring, staff training updates, menu optimization, and technology upgrades.</p>
+        </div>
+        
+        <div class="bg-white rounded-2xl p-8 shadow-lg scroll-animate">
+          <div class="w-16 h-16 bg-gradient-to-br from-red-500 to-red-600 rounded-2xl flex items-center justify-center mb-6">
+            <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"></path>
+            </svg>
+          </div>
+          <h3 class="text-xl font-bold text-rich-black mb-4">Renovation & Rebranding</h3>
+          <p class="text-gray-600">Transformation services for existing establishments including concept refresh, interior redesign, menu revamp, and operational improvements.</p>
+        </div>
+        
+        <div class="bg-white rounded-2xl p-8 shadow-lg scroll-animate">
+          <div class="w-16 h-16 bg-gradient-to-br from-cyan-500 to-cyan-600 rounded-2xl flex items-center justify-center mb-6">
+            <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"></path>
+            </svg>
+          </div>
+          <h3 class="text-xl font-bold text-rich-black mb-4">Franchise & Scale Setup</h3>
+          <p class="text-gray-600">Expansion support including franchise model development, multi-location setup, standardization processes, and growth strategy implementation.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+  <!-- Process Section -->
+  <section class="py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-16 scroll-animate">
+        <h2 class="text-3xl md:text-4xl font-bold text-rich-black mb-4">
+          Our 6-Step Setup Process
+        </h2>
+        <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+          A systematic approach that ensures your hospitality venture launches successfully and operates efficiently
+        </p>
+      </div>
+      
+      <div class="relative">
+        <!-- Timeline line -->
+        <div class="hidden lg:block absolute left-1/2 transform -translate-x-px h-full w-0.5 bg-gradient-to-b from-deep-red to-blue-500"></div>
+        
+        <!-- Process steps -->
+        <div class="space-y-12">
+          <!-- Step 1 -->
+          <div class="lg:flex lg:items-center scroll-animate">
+            <div class="lg:w-1/2 lg:pr-8">
+              <div class="bg-gradient-to-br from-deep-red to-red-600 text-white p-8 rounded-2xl">
+                <div class="flex items-center mb-4">
+                  <div class="w-12 h-12 bg-white/20 rounded-full flex items-center justify-center mr-4">
+                    <span class="text-xl font-bold">1</span>
+                  </div>
+                  <h3 class="text-2xl font-bold">Strategy & Planning</h3>
+                </div>
+                <p class="text-white/90">Comprehensive feasibility studies, market analysis, business planning, and investment optimization to set the foundation for success.</p>
+              </div>
+            </div>
+            <div class="hidden lg:block lg:w-8 flex-shrink-0">
+              <div class="w-8 h-8 bg-deep-red rounded-full border-4 border-white shadow-lg mx-auto"></div>
+            </div>
+            <div class="lg:w-1/2 lg:pl-8"></div>
+          </div>
+          
+          <!-- Step 2 -->
+          <div class="lg:flex lg:items-center lg:flex-row-reverse scroll-animate">
+            <div class="lg:w-1/2 lg:pl-8">
+              <div class="bg-gradient-to-br from-green-500 to-green-600 text-white p-8 rounded-2xl">
+                <div class="flex items-center mb-4">
+                  <div class="w-12 h-12 bg-white/20 rounded-full flex items-center justify-center mr-4">
+                    <span class="text-xl font-bold">2</span>
+                  </div>
+                  <h3 class="text-2xl font-bold">Licensing & Compliance</h3>
+                </div>
+                <p class="text-white/90">All regulatory approvals, licenses, and compliance requirements handled efficiently with our expert legal and regulatory team.</p>
+              </div>
+            </div>
+            <div class="hidden lg:block lg:w-8 flex-shrink-0">
+              <div class="w-8 h-8 bg-green-500 rounded-full border-4 border-white shadow-lg mx-auto"></div>
+            </div>
+            <div class="lg:w-1/2 lg:pr-8"></div>
+          </div>
+          
+          <!-- Step 3 -->
+          <div class="lg:flex lg:items-center scroll-animate">
+            <div class="lg:w-1/2 lg:pr-8">
+              <div class="bg-gradient-to-br from-purple-500 to-purple-600 text-white p-8 rounded-2xl">
+                <div class="flex items-center mb-4">
+                  <div class="w-12 h-12 bg-white/20 rounded-full flex items-center justify-center mr-4">
+                    <span class="text-xl font-bold">3</span>
+                  </div>
+                  <h3 class="text-2xl font-bold">Sourcing</h3>
+                </div>
+                <p class="text-white/90">Strategic procurement of equipment, furniture, technology, and supplies from our network of 1000+ verified vendors at best prices.</p>
+              </div>
+            </div>
+            <div class="hidden lg:block lg:w-8 flex-shrink-0">
+              <div class="w-8 h-8 bg-purple-500 rounded-full border-4 border-white shadow-lg mx-auto"></div>
+            </div>
+            <div class="lg:w-1/2 lg:pl-8"></div>
+          </div>
+          
+          <!-- Step 4 -->
+          <div class="lg:flex lg:items-center lg:flex-row-reverse scroll-animate">
+            <div class="lg:w-1/2 lg:pl-8">
+              <div class="bg-gradient-to-br from-orange-500 to-orange-600 text-white p-8 rounded-2xl">
+                <div class="flex items-center mb-4">
+                  <div class="w-12 h-12 bg-white/20 rounded-full flex items-center justify-center mr-4">
+                    <span class="text-xl font-bold">4</span>
+                  </div>
+                  <h3 class="text-2xl font-bold">Setup</h3>
+                </div>
+                <p class="text-white/90">Complete physical setup including kitchen design, interior decoration, equipment installation, and technology integration.</p>
+              </div>
+            </div>
+            <div class="hidden lg:block lg:w-8 flex-shrink-0">
+              <div class="w-8 h-8 bg-orange-500 rounded-full border-4 border-white shadow-lg mx-auto"></div>
+            </div>
+            <div class="lg:w-1/2 lg:pr-8"></div>
+          </div>
+          
+          <!-- Step 5 -->
+          <div class="lg:flex lg:items-center scroll-animate">
+            <div class="lg:w-1/2 lg:pr-8">
+              <div class="bg-gradient-to-br from-teal-500 to-teal-600 text-white p-8 rounded-2xl">
+                <div class="flex items-center mb-4">
+                  <div class="w-12 h-12 bg-white/20 rounded-full flex items-center justify-center mr-4">
+                    <span class="text-xl font-bold">5</span>
+                  </div>
+                  <h3 class="text-2xl font-bold">SOPs & Staff</h3>
+                </div>
+                <p class="text-white/90">Staff recruitment, comprehensive training programs, SOP development, and operational systems implementation for service excellence.</p>
+              </div>
+            </div>
+            <div class="hidden lg:block lg:w-8 flex-shrink-0">
+              <div class="w-8 h-8 bg-teal-500 rounded-full border-4 border-white shadow-lg mx-auto"></div>
+            </div>
+            <div class="lg:w-1/2 lg:pl-8"></div>
+          </div>
+          
+          <!-- Step 6 -->
+          <div class="lg:flex lg:items-center lg:flex-row-reverse scroll-animate">
+            <div class="lg:w-1/2 lg:pl-8">
+              <div class="bg-gradient-to-br from-blue-500 to-blue-600 text-white p-8 rounded-2xl">
+                <div class="flex items-center mb-4">
+                  <div class="w-12 h-12 bg-white/20 rounded-full flex items-center justify-center mr-4">
+                    <span class="text-xl font-bold">6</span>
+                  </div>
+                  <h3 class="text-2xl font-bold">Launch Support</h3>
+                </div>
+                <p class="text-white/90">Grand opening support, marketing campaigns, initial operations monitoring, and ongoing guidance for sustained success.</p>
+              </div>
+            </div>
+            <div class="hidden lg:block lg:w-8 flex-shrink-0">
+              <div class="w-8 h-8 bg-blue-500 rounded-full border-4 border-white shadow-lg mx-auto"></div>
+            </div>
+            <div class="lg:w-1/2 lg:pr-8"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+  <!-- CTA Section -->
+  <section class="py-20 bg-gradient-to-r from-rich-black to-gray-900 relative overflow-hidden">
+    <div class="absolute inset-0 opacity-10">
+      <div class="absolute top-0 left-1/4 w-96 h-96 bg-deep-red rounded-full filter blur-3xl animate-pulse-slow"></div>
+      <div class="absolute bottom-0 right-1/4 w-96 h-96 bg-blue-500 rounded-full filter blur-3xl animate-pulse-slow" style="animation-delay: 1.5s;"></div>
+    </div>
+    
+    <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <div class="scroll-animate">
+        <h2 class="text-3xl md:text-5xl font-bold text-white mb-6">
+          Ready to Transform Your<br>
+          <span class="text-transparent bg-clip-text bg-gradient-to-r from-deep-red to-red-400">Hospitality Vision</span><br>
+          Into Reality?
+        </h2>
+        
+        <p class="text-xl text-gray-300 mb-12 max-w-2xl mx-auto">
+          Get started with India's most comprehensive hospitality setup service and join our family of successful entrepreneurs
+        </p>
+        
+        <div class="flex flex-col sm:flex-row gap-6 justify-center items-center">
+          <a href="/start-setup" class="bg-gradient-to-r from-deep-red to-red-600 text-white px-10 py-4 rounded-full font-semibold text-lg hover:from-red-600 hover:to-red-700 transform hover:scale-105 transition-all duration-300 shadow-xl">
+            Start Your Setup Journey
+          </a>
+          <a href="https://wa.me/917219370997" target="_blank" rel="noopener" class="glass text-white px-10 py-4 rounded-full font-semibold text-lg hover:bg-white/20 transform hover:scale-105 transition-all duration-300">
+            Consult Our Experts
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+</Layout>

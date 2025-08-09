@@ -1,0 +1,213 @@
+---
+import Layout from '../layouts/Layout.astro';
+
+const title = "Meet Our Founders - Sagar Ghavat & Sunil Gour | HorecaCraft";
+const description = "Meet HorecaCraft founders - Sagar Ghavat (CEO) & Sunil Gour (COO). 20+ years hospitality experience in guest experience, automation, SOPs & operations.";
+
+const localBusinessSchema = {
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "HorecaCraft",
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.9",
+    "reviewCount": "120"
+  },
+  "founder": [
+    {
+      "@type": "Person",
+      "name": "Sagar Ghavat",
+      "jobTitle": "Founder & CEO",
+      "url": "https://sagar-ghavat.carrd.co",
+      "knowsAbout": ["Guest Experience", "Automation", "Kitchen Setup", "Branding"],
+      "worksFor": { "@type": "Organization", "name": "HorecaCraft" }
+    },
+    {
+      "@type": "Person",
+      "name": "Sunil Gour",
+      "jobTitle": "Co-Founder & COO",
+      "url": "https://sunil-gour.carrd.co",
+      "knowsAbout": ["5-Star SOPs", "Staffing", "Compliance", "Operations"],
+      "worksFor": { "@type": "Organization", "name": "HorecaCraft" }
+    }
+  ],
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Anjuna",
+    "addressRegion": "Goa",
+    "addressCountry": "India"
+  },
+  "contactPoint": [
+    { "@type": "ContactPoint", "telephone": "+917219370997", "contactType": "Founder & CEO" },
+    { "@type": "ContactPoint", "telephone": "+919021509735", "contactType": "Co-Founder & COO" }
+  ]
+};
+
+const personSchema = {
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Sagar Ghavat",
+  "jobTitle": "Founder & CEO",
+  "worksFor": { "@type": "Organization", "name": "HorecaCraft" },
+  "telephone": "+917219370997",
+  "knowsAbout": ["Guest Experience", "Automation", "Kitchen Setup", "Branding"]
+};
+
+const person2Schema = {
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Sunil Gour",
+  "jobTitle": "Co-Founder & COO",
+  "worksFor": { "@type": "Organization", "name": "HorecaCraft" },
+  "telephone": "+919021509735",
+  "knowsAbout": ["5-Star SOPs", "Staffing", "Compliance", "Operations"]
+};
+---
+
+<Layout title={title} description={description} schema={`${JSON.stringify(localBusinessSchema)},${JSON.stringify(personSchema)},${JSON.stringify(person2Schema)}`} canonical="https://horecacraft.in/founders">
+
+  <!-- Hero Section -->
+  <section class="pt-20 pb-16 bg-gradient-to-br from-rich-black via-gray-900 to-rich-black relative overflow-hidden">
+    <div class="absolute inset-0 opacity-20">
+      <div class="absolute top-1/4 left-1/4 w-96 h-96 bg-deep-red rounded-full filter blur-3xl animate-pulse-slow"></div>
+      <div class="absolute bottom-1/4 right-1/4 w-96 h-96 bg-blue-500 rounded-full filter blur-3xl animate-pulse-slow" style="animation-delay: 1s;"></div>
+    </div>
+    <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <div class="scroll-animate">
+        <h1 class="text-4xl md:text-6xl font-bold text-white mb-6 leading-tight">
+          Meet the <span class="text-transparent bg-clip-text bg-gradient-to-r from-deep-red to-red-400">Visionaries</span><br>
+          Behind HorecaCraft
+        </h1>
+        <p class="text-xl md:text-2xl text-gray-300 mb-8 max-w-3xl mx-auto">
+          Together, we bring 20+ years of hospitality excellence to transform your dreams into successful businesses.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Founders Section -->
+  <section class="py-20 bg-gray-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+      <!-- Sagar Ghavat -->
+      <div class="mb-20 scroll-animate">
+        <div class="bg-white rounded-3xl shadow-2xl overflow-hidden hover:shadow-3xl transition-all duration-500 group">
+          <div class="lg:flex">
+            <div class="lg:w-1/3 bg-gradient-to-br from-deep-red to-red-600 p-8 lg:p-12 flex items-center justify-center relative overflow-hidden">
+              <div class="absolute inset-0 opacity-10">
+                <div class="absolute top-0 left-0 w-32 h-32 bg-white rounded-full -translate-x-16 -translate-y-16"></div>
+                <div class="absolute bottom-0 right-0 w-40 h-40 bg-white rounded-full translate-x-20 translate-y-20"></div>
+              </div>
+              <div class="text-center relative z-10">
+                <div class="w-32 h-32 bg-white/20 rounded-full flex items-center justify-center mx-auto mb-6 group-hover:scale-110 transition-transform duration-300">
+                  <span class="text-4xl font-bold text-white">SG</span>
+                </div>
+                <h2 class="text-3xl font-bold text-white mb-2">Sagar Ghavat</h2>
+                <p class="text-xl text-white/90 mb-4">Founder & CEO</p>
+              </div>
+            </div>
+            <div class="lg:w-2/3 p-8 lg:p-12">
+              <h3 class="text-2xl font-bold text-rich-black mb-4">Transforming Hospitality Through Innovation</h3>
+              <p class="text-gray-600 text-lg leading-relaxed mb-6">
+                As the visionary founder and CEO of Horecacraft, Sagar brings an innovative approach to hospitality setup and operations. His expertise spans guest experience optimization, operational automation, commercial kitchen design, and brand development.
+              </p>
+              <p class="text-gray-600 text-lg leading-relaxed mb-6">
+                Sagar's passion for excellence has led to the successful setup of numerous hospitality ventures across India. His deep understanding of modern consumer preferences, combined with technical expertise in kitchen operations and automation systems, makes him a sought-after consultant.
+              </p>
+              <p class="text-gray-600 text-lg leading-relaxed">
+                Under his leadership, Horecacraft has become synonymous with innovation, quality, and reliable service delivery. His commitment to leveraging technology for operational efficiency has helped numerous clients achieve sustainable growth and profitability.
+              </p>
+              <div class="flex items-center justify-between mt-6">
+                <div>
+                  <div class="text-sm text-gray-500 mb-1">Expertise Areas</div>
+                  <div class="text-rich-black font-semibold">Guest Experience • Automation • Kitchen Setup • Branding</div>
+                </div>
+                <a href="https://sagar-ghavat.carrd.co" target="_blank" rel="noopener" class="bg-deep-red text-white px-6 py-3 rounded-full font-semibold hover:bg-red-700 transform hover:scale-105 transition-all duration-300 shadow-lg">
+                  View Portfolio
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Sunil Gour -->
+      <div class="mb-20 scroll-animate">
+        <div class="bg-white rounded-3xl shadow-2xl overflow-hidden hover:shadow-3xl transition-all duration-500 group">
+          <div class="lg:flex lg:flex-row-reverse">
+            <div class="lg:w-1/3 bg-gradient-to-br from-blue-500 to-blue-600 p-8 lg:p-12 flex items-center justify-center relative overflow-hidden">
+              <div class="absolute inset-0 opacity-10">
+                <div class="absolute top-0 right-0 w-32 h-32 bg-white rounded-full translate-x-16 -translate-y-16"></div>
+                <div class="absolute bottom-0 left-0 w-40 h-40 bg-white rounded-full -translate-x-20 translate-y-20"></div>
+              </div>
+              <div class="text-center relative z-10">
+                <div class="w-32 h-32 bg-white/20 rounded-full flex items-center justify-center mx-auto mb-6 group-hover:scale-110 transition-transform duration-300">
+                  <span class="text-4xl font-bold text-white">SG</span>
+                </div>
+                <h2 class="text-3xl font-bold text-white mb-2">Sunil Gour</h2>
+                <p class="text-xl text-white/90 mb-4">Co-Founder & COO</p>
+              </div>
+            </div>
+            <div class="lg:w-2/3 p-8 lg:p-12">
+              <h3 class="text-2xl font-bold text-rich-black mb-4">Excellence in Operations & Compliance</h3>
+              <p class="text-gray-600 text-lg leading-relaxed mb-6">
+                Sunil serves as the operational backbone of Horecacraft, bringing extensive experience in developing and implementing 5-star SOPs. His expertise in staff management, regulatory compliance, and operational excellence ensures every project delivers sustainable results.
+              </p>
+              <p class="text-gray-600 text-lg leading-relaxed mb-6">
+                With a keen eye for detail, Sunil has developed systems that streamline workflows, enhance service quality, and ensure compliance. His approach combines traditional hospitality values with modern efficiency.
+              </p>
+              <p class="text-gray-600 text-lg leading-relaxed">
+                Sunil's commitment to operational excellence and staff development has been instrumental in creating successful ventures that deliver exceptional guest experiences while maintaining profitability.
+              </p>
+              <div class="flex items-center justify-between mt-6">
+                <div>
+                  <div class="text-sm text-gray-500 mb-1">Expertise Areas</div>
+                  <div class="text-rich-black font-semibold">5-Star SOPs • Staffing • Compliance • Operations</div>
+                </div>
+                <a href="https://sunil-gour.carrd.co" target="_blank" rel="noopener" class="bg-blue-500 text-white px-6 py-3 rounded-full font-semibold hover:bg-blue-600 transform hover:scale-105 transition-all duration-300 shadow-lg">
+                  View Portfolio
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Combined Experience -->
+      <div class="text-center scroll-animate">
+        <div class="bg-gradient-to-r from-rich-black to-gray-900 rounded-3xl p-12 text-white">
+          <h2 class="text-3xl md:text-4xl font-bold mb-6">
+            Together, We Bring <span class="text-transparent bg-clip-text bg-gradient-to-r from-deep-red to-red-400">20+ Years</span> of Hospitality Excellence
+          </h2>
+          <p class="text-xl text-gray-300 mb-8 max-w-3xl mx-auto">
+            Combined expertise covers every aspect of hospitality setup & operations, from strategic planning & compliance to operational excellence & guest experience optimization.
+          </p>
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
+            <div class="text-center">
+              <div class="text-4xl font-bold text-deep-red mb-2">47+</div>
+              <div class="text-gray-300">Projects Completed</div>
+            </div>
+            <div class="text-center">
+              <div class="text-4xl font-bold text-blue-400 mb-2">7</div>
+              <div class="text-gray-300">Pre-Opening Projects</div>
+            </div>
+            <div class="text-center">
+              <div class="text-4xl font-bold text-green-400 mb-2">1000+</div>
+              <div class="text-gray-300">Vendor Partners</div>
+            </div>
+          </div>
+          <div class="flex flex-col sm:flex-row gap-4 justify-center">
+            <a href="/start-setup" class="bg-gradient-to-r from-deep-red to-red-600 text-white px-8 py-4 rounded-full font-semibold text-lg hover:from-red-600 hover:to-red-700 transform hover:scale-105 transition-all duration-300 shadow-lg">
+              Start Your Journey
+            </a>
+            <a href="https://wa.me/917219370997" target="_blank" rel="noopener" class="glass-dark text-white px-8 py-4 rounded-full font-semibold text-lg hover:bg-white/20 transform hover:scale-105 transition-all duration-300">
+              Connect With Us
+            </a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+</Layout>

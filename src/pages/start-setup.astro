@@ -1,0 +1,444 @@
+---
+import Layout from '../layouts/Layout.astro';
+
+const title = "Start Hospitality Setup | Hotel, Restaurant, Café | HorecaCraft";
+const description = "Begin your hospitality venture with expert guidance. Complete setup services for hotels, restaurants, cafés & QSRs. Get started with India's top consultants.";
+
+const localBusinessSchema = {
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "HorecaCraft",
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.9",
+    "reviewCount": "120"
+  },
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Anjuna",
+    "addressRegion": "Goa",
+    "addressCountry": "India"
+  },
+  "telephone": "+917219370997"
+};
+
+const faqSchema = JSON.stringify({
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How long does a complete hospitality setup take?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Typically 4-8 months depending on project complexity. Small cafés and QSRs can be completed in 3-4 months, while larger hotels and resorts may take 6-8 months. We provide detailed timelines during consultation."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What licenses and approvals do I need for my hospitality business?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Essential licenses include FSSAI license, trade license, fire NOC, liquor license (if applicable), pollution control clearance, GST registration, and municipal approvals. We handle all licensing requirements for you."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do you help with equipment and vendor sourcing?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, we have a network of 1000+ verified vendors across India. We source all equipment, furniture, technology, and supplies at competitive prices with quality assurance and warranty support."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can you help set up hospitality businesses outside Goa?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Absolutely! We provide pan-India services and have successfully completed projects across major cities including Mumbai, Bangalore, Delhi, Chennai, Pune, and many more locations."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is included in your ongoing support services?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Our ongoing support includes operations monitoring, staff training updates, menu optimization, technology upgrades, compliance assistance, and performance improvement consultations."
+      }
+    }
+  ]
+});
+
+const contactSchema = JSON.stringify({
+  "@context": "https://schema.org",
+  "@type": "ContactPoint",
+  "contactType": "Customer Service",
+  "telephone": ["+917219370997", "+919021509735"],
+  "availableLanguage": ["English", "Hindi"],
+  "areaServed": "India"
+});
+---
+
+<Layout title={title} description={description} schema={`${JSON.stringify(localBusinessSchema)},${faqSchema},${contactSchema}`} canonical="https://horecacraft.in/start-setup">
+  <!-- Hero Section -->
+  <section class="pt-20 pb-16 bg-gradient-to-br from-rich-black via-gray-900 to-rich-black relative overflow-hidden">
+    <div class="absolute inset-0 opacity-20">
+      <div class="absolute top-1/4 left-1/4 w-96 h-96 bg-deep-red rounded-full filter blur-3xl animate-pulse-slow"></div>
+      <div class="absolute bottom-1/4 right-1/4 w-96 h-96 bg-blue-500 rounded-full filter blur-3xl animate-pulse-slow" style="animation-delay: 1s;"></div>
+    </div>
+    
+    <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <div class="scroll-animate">
+        <h1 class="text-4xl md:text-6xl font-bold text-white mb-6 leading-tight">
+          Start Your <span class="text-transparent bg-clip-text bg-gradient-to-r from-deep-red to-red-400">Hospitality</span><br>
+          Setup Journey
+        </h1>
+        
+        <p class="text-xl md:text-2xl text-gray-300 mb-8 max-w-3xl mx-auto">
+          Transform your hospitality dreams into reality with India's most comprehensive setup service
+        </p>
+      </div>
+    </div>
+  </section>
+  
+  <!-- Form Section -->
+  <section class="py-20 bg-gray-50">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="bg-white rounded-3xl shadow-2xl overflow-hidden">
+        <div class="p-8 lg:p-12">
+          <div class="text-center mb-12 scroll-animate">
+            <h2 class="text-3xl md:text-4xl font-bold text-rich-black mb-4">
+              Let's Build Your Success Story
+            </h2>
+            <p class="text-xl text-gray-600">
+              Fill out the form below and our experts will contact you within 24 hours
+            </p>
+          </div>
+          
+          <form id="setup-form" class="space-y-8 scroll-animate">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+              <div>
+                <label for="name" class="block text-sm font-semibold text-gray-700 mb-2">Your Name *</label>
+                <input type="text" id="name" name="name" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-deep-red focus:border-transparent transition-colors">
+              </div>
+              
+              <div>
+                <label for="brand" class="block text-sm font-semibold text-gray-700 mb-2">Brand/Business Name *</label>
+                <input type="text" id="brand" name="brand" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-deep-red focus:border-transparent transition-colors">
+              </div>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+              <div>
+                <label for="business-type" class="block text-sm font-semibold text-gray-700 mb-2">Business Type *</label>
+                <select id="business-type" name="businessType" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-deep-red focus:border-transparent transition-colors">
+                  <option value="">Select Business Type</option>
+                  <option value="hotel">Hotel</option>
+                  <option value="resort">Resort</option>
+                  <option value="villa">Villa</option>
+                  <option value="hostel">Hostel</option>
+                  <option value="restaurant">Restaurant</option>
+                  <option value="cafe">Café</option>
+                  <option value="qsr">QSR/Fast Food</option>
+                  <option value="bar">Bar/Pub</option>
+                  <option value="other">Other</option>
+                </select>
+              </div>
+              
+              <div>
+                <label for="city" class="block text-sm font-semibold text-gray-700 mb-2">City/Location *</label>
+                <input type="text" id="city" name="city" required placeholder="e.g., Mumbai, Goa, Bangalore" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-deep-red focus:border-transparent transition-colors">
+              </div>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+              <div>
+                <label for="launch-date" class="block text-sm font-semibold text-gray-700 mb-2">Expected Launch Date</label>
+                <input type="date" id="launch-date" name="launchDate" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-deep-red focus:border-transparent transition-colors">
+              </div>
+              
+              <div>
+                <label for="property-size" class="block text-sm font-semibold text-gray-700 mb-2">Property Size (sq ft)</label>
+                <input type="number" id="property-size" name="propertySize" placeholder="e.g., 2000" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-deep-red focus:border-transparent transition-colors">
+              </div>
+            </div>
+            
+            <div>
+              <label for="services" class="block text-sm font-semibold text-gray-700 mb-2">Required Services *</label>
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mt-3">
+                <div class="flex items-center">
+                  <input type="checkbox" id="feasibility" name="services" value="feasibility" class="h-5 w-5 text-deep-red border-gray-300 rounded focus:ring-deep-red">
+                  <label for="feasibility" class="ml-3 text-gray-700">Feasibility Planning</label>
+                </div>
+                <div class="flex items-center">
+                  <input type="checkbox" id="licensing" name="services" value="licensing" class="h-5 w-5 text-deep-red border-gray-300 rounded focus:ring-deep-red">
+                  <label for="licensing" class="ml-3 text-gray-700">Licensing & Compliance</label>
+                </div>
+                <div class="flex items-center">
+                  <input type="checkbox" id="sourcing" name="services" value="sourcing" class="h-5 w-5 text-deep-red border-gray-300 rounded focus:ring-deep-red">
+                  <label for="sourcing" class="ml-3 text-gray-700">Vendor Sourcing</label>
+                </div>
+                <div class="flex items-center">
+                  <input type="checkbox" id="setup" name="services" value="setup" class="h-5 w-5 text-deep-red border-gray-300 rounded focus:ring-deep-red">
+                  <label for="setup" class="ml-3 text-gray-700">Kitchen & Interior Setup</label>
+                </div>
+                <div class="flex items-center">
+                  <input type="checkbox" id="staffing" name="services" value="staffing" class="h-5 w-5 text-deep-red border-gray-300 rounded focus:ring-deep-red">
+                  <label for="staffing" class="ml-3 text-gray-700">Staff Hiring & Training</label>
+                </div>
+                <div class="flex items-center">
+                  <input type="checkbox" id="launch" name="services" value="launch" class="h-5 w-5 text-deep-red border-gray-300 rounded focus:ring-deep-red">
+                  <label for="launch" class="ml-3 text-gray-700">Launch Support</label>
+                </div>
+              </div>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+              <div>
+                <label for="whatsapp" class="block text-sm font-semibold text-gray-700 mb-2">WhatsApp Number *</label>
+                <input type="tel" id="whatsapp" name="whatsapp" required placeholder="+91 9876543210" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-deep-red focus:border-transparent transition-colors">
+              </div>
+              
+              <div>
+                <label for="email" class="block text-sm font-semibold text-gray-700 mb-2">Email Address *</label>
+                <input type="email" id="email" name="email" required placeholder="you@example.com" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-deep-red focus:border-transparent transition-colors">
+              </div>
+            </div>
+            
+            <div>
+              <label for="additional-info" class="block text-sm font-semibold text-gray-700 mb-2">Additional Information</label>
+              <textarea id="additional-info" name="additionalInfo" rows="4" placeholder="Tell us more about your project, specific requirements, or any questions you have..." class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-deep-red focus:border-transparent transition-colors"></textarea>
+            </div>
+            
+            <div class="text-center">
+              <button type="submit" class="bg-gradient-to-r from-deep-red to-red-600 text-white px-12 py-4 rounded-full font-semibold text-lg hover:from-red-600 hover:to-red-700 transform hover:scale-105 transition-all duration-300 shadow-xl">
+                Start My Setup Journey
+              </button>
+            </div>
+          </form>
+          
+          <!-- Success Message -->
+          <div id="success-message" class="hidden text-center py-12">
+            <div class="w-20 h-20 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-6">
+              <svg class="w-10 h-10 text-green-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+              </svg>
+            </div>
+            <h3 class="text-2xl font-bold text-rich-black mb-4">Thank You!</h3>
+            <p class="text-gray-600 text-lg">We've received your details and will contact you within 24 hours to discuss your hospitality setup journey.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+  <!-- FAQ Section -->
+  <section class="py-20 bg-white">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-16 scroll-animate">
+        <h2 class="text-3xl md:text-4xl font-bold text-rich-black mb-4">
+          Frequently Asked Questions
+        </h2>
+        <p class="text-xl text-gray-600">
+          Get answers to common questions about our hospitality setup services
+        </p>
+      </div>
+      
+      <div class="space-y-6">
+        <!-- FAQ 1 -->
+        <div class="bg-gray-50 rounded-2xl overflow-hidden scroll-animate">
+          <button class="faq-trigger w-full px-8 py-6 text-left flex items-center justify-between hover:bg-gray-100 transition-colors">
+            <h3 class="text-lg font-semibold text-rich-black">How long does a complete hospitality setup take?</h3>
+            <svg class="w-6 h-6 text-gray-500 transform transition-transform faq-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+            </svg>
+          </button>
+          <div class="faq-content hidden px-8 pb-6">
+            <p class="text-gray-600">Typically 4-8 months depending on project complexity. Small cafés and QSRs can be completed in 3-4 months, while larger hotels and resorts may take 6-8 months. We provide detailed timelines during consultation based on your specific requirements, location, and scope of work.</p>
+          </div>
+        </div>
+        
+        <!-- FAQ 2 -->
+        <div class="bg-gray-50 rounded-2xl overflow-hidden scroll-animate">
+          <button class="faq-trigger w-full px-8 py-6 text-left flex items-center justify-between hover:bg-gray-100 transition-colors">
+            <h3 class="text-lg font-semibold text-rich-black">What licenses and approvals do I need for my hospitality business?</h3>
+            <svg class="w-6 h-6 text-gray-500 transform transition-transform faq-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+            </svg>
+          </button>
+          <div class="faq-content hidden px-8 pb-6">
+            <p class="text-gray-600">Essential licenses include FSSAI license, trade license, fire NOC, liquor license (if applicable), pollution control clearance, GST registration, and municipal approvals. The exact requirements vary by state and business type. We handle all licensing requirements for you, ensuring 100% compliance with local regulations.</p>
+          </div>
+        </div>
+        
+        <!-- FAQ 3 -->
+        <div class="bg-gray-50 rounded-2xl overflow-hidden scroll-animate">
+          <button class="faq-trigger w-full px-8 py-6 text-left flex items-center justify-between hover:bg-gray-100 transition-colors">
+            <h3 class="text-lg font-semibold text-rich-black">Do you help with equipment and vendor sourcing?</h3>
+            <svg class="w-6 h-6 text-gray-500 transform transition-transform faq-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+            </svg>
+          </button>
+          <div class="faq-content hidden px-8 pb-6">
+            <p class="text-gray-600">Yes, we have a network of 1000+ verified vendors across India. We source all equipment, furniture, technology, and supplies at competitive prices with quality assurance and warranty support. Our procurement team negotiates bulk pricing and ensures timely delivery.</p>
+          </div>
+        </div>
+        
+        <!-- FAQ 4 -->
+        <div class="bg-gray-50 rounded-2xl overflow-hidden scroll-animate">
+          <button class="faq-trigger w-full px-8 py-6 text-left flex items-center justify-between hover:bg-gray-100 transition-colors">
+            <h3 class="text-lg font-semibold text-rich-black">How much does it cost to set up a hospitality business?</h3>
+            <svg class="w-6 h-6 text-gray-500 transform transition-transform faq-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+            </svg>
+          </button>
+          <div class="faq-content hidden px-8 pb-6">
+            <p class="text-gray-600">Investment varies significantly based on business type, location, size, and concept. A small café might require ₹10-20 lakhs, while a full-service restaurant could need ₹50 lakhs to ₹2 crores. We provide detailed cost breakdowns during consultation, helping you optimize your investment for maximum ROI.</p>
+          </div>
+        </div>
+        
+        <!-- FAQ 5 -->
+        <div class="bg-gray-50 rounded-2xl overflow-hidden scroll-animate">
+          <button class="faq-trigger w-full px-8 py-6 text-left flex items-center justify-between hover:bg-gray-100 transition-colors">
+            <h3 class="text-lg font-semibold text-rich-black">Can you help set up hospitality businesses outside Goa?</h3>
+            <svg class="w-6 h-6 text-gray-500 transform transition-transform faq-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+            </svg>
+          </button>
+          <div class="faq-content hidden px-8 pb-6">
+            <p class="text-gray-600">Absolutely! We provide pan-India services and have successfully completed projects across major cities including Mumbai, Bangalore, Delhi, Chennai, Pune, Hyderabad, and many more locations. Our team travels to your location for on-site work.</p>
+          </div>
+        </div>
+        
+        <!-- FAQ 6 -->
+        <div class="bg-gray-50 rounded-2xl overflow-hidden scroll-animate">
+          <button class="faq-trigger w-full px-8 py-6 text-left flex items-center justify-between hover:bg-gray-100 transition-colors">
+            <h3 class="text-lg font-semibold text-rich-black">Do you provide staff recruitment and training?</h3>
+            <svg class="w-6 h-6 text-gray-500 transform transition-transform faq-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+            </svg>
+          </button>
+          <div class="faq-content hidden px-8 pb-6">
+            <p class="text-gray-600">Yes, we handle complete staff recruitment including job posting, candidate screening, interviews, and selection. We also provide comprehensive training programs covering service standards, food safety, operations, and customer service to ensure your team delivers excellent guest experiences.</p>
+          </div>
+        </div>
+        
+        <!-- FAQ 7 -->
+        <div class="bg-gray-50 rounded-2xl overflow-hidden scroll-animate">
+          <button class="faq-trigger w-full px-8 py-6 text-left flex items-center justify-between hover:bg-gray-100 transition-colors">
+            <h3 class="text-lg font-semibold text-rich-black">What is included in your launch support?</h3>
+            <svg class="w-6 h-6 text-gray-500 transform transition-transform faq-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+            </svg>
+          </button>
+          <div class="faq-content hidden px-8 pb-6">
+            <p class="text-gray-600">Launch support includes soft opening planning, marketing strategy, grand opening events, initial operations monitoring, customer feedback management, and troubleshooting any operational issues during the first few weeks of operation.</p>
+          </div>
+        </div>
+        
+        <!-- FAQ 8 -->
+        <div class="bg-gray-50 rounded-2xl overflow-hidden scroll-animate">
+          <button class="faq-trigger w-full px-8 py-6 text-left flex items-center justify-between hover:bg-gray-100 transition-colors">
+            <h3 class="text-lg font-semibold text-rich-black">Do you have ongoing support after setup completion?</h3>
+            <svg class="w-6 h-6 text-gray-500 transform transition-transform faq-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+            </svg>
+          </button>
+          <div class="faq-content hidden px-8 pb-6">
+            <p class="text-gray-600">Yes, we offer ongoing support services including operations monitoring, staff training updates, menu optimization, technology upgrades, compliance assistance, and performance improvement consultations. We're committed to your long-term success.</p>
+          </div>
+        </div>
+        
+        <!-- FAQ 9 -->
+        <div class="bg-gray-50 rounded-2xl overflow-hidden scroll-animate">
+          <button class="faq-trigger w-full px-8 py-6 text-left flex items-center justify-between hover:bg-gray-100 transition-colors">
+            <h3 class="text-lg font-semibold text-rich-black">Can you help with renovation of existing hospitality businesses?</h3>
+            <svg class="w-6 h-6 text-gray-500 transform transition-transform faq-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+            </svg>
+          </button>
+          <div class="faq-content hidden px-8 pb-6">
+            <p class="text-gray-600">Absolutely! We provide renovation and rebranding services for existing establishments including concept refresh, interior redesign, menu revamp, operational improvements, and staff retraining to help boost performance and customer satisfaction.</p>
+          </div>
+        </div>
+        
+        <!-- FAQ 10 -->
+        <div class="bg-gray-50 rounded-2xl overflow-hidden scroll-animate">
+          <button class="faq-trigger w-full px-8 py-6 text-left flex items-center justify-between hover:bg-gray-100 transition-colors">
+            <h3 class="text-lg font-semibold text-rich-black">What makes Horecacraft different from other consultants?</h3>
+            <svg class="w-6 h-6 text-gray-500 transform transition-transform faq-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+            </svg>
+          </button>
+          <div class="faq-content hidden px-8 pb-6">
+            <p class="text-gray-600">We're India's first truly end-to-end hospitality setup service. Unlike others who focus on single aspects, we handle everything from feasibility studies to ongoing operations. Our 1000+ vendor network, 20+ years combined experience, and commitment to long-term success sets us apart.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</Layout>
+
+<script>
+  // Form submission
+  document.getElementById('setup-form').addEventListener('submit', function(e) {
+    e.preventDefault();
+    
+    const formData = new FormData(this);
+    const data = Object.fromEntries(formData.entries());
+    
+    // Get selected services
+    const services = Array.from(document.querySelectorAll('input[name="services"]:checked'))
+      .map(cb => cb.value);
+    data.services = services;
+    
+    // Prepare WhatsApp message
+    let message = `Hi Horecacraft! I'm interested in hospitality setup services.\n\n`;
+    message += `Name: ${data.name}\n`;
+    message += `Brand: ${data.brand}\n`;
+    message += `Business Type: ${data.businessType}\n`;
+    message += `Location: ${data.city}\n`;
+    message += `Launch Date: ${data.launchDate || 'Not specified'}\n`;
+    message += `Property Size: ${data.propertySize ? data.propertySize + ' sq ft' : 'Not specified'}\n`;
+    message += `Required Services: ${services.length > 0 ? services.join(', ') : 'To be discussed'}\n`;
+    message += `Email: ${data.email}\n`;
+    if (data.additionalInfo) {
+      message += `Additional Info: ${data.additionalInfo}\n`;
+    }
+    message += `\nPlease contact me to discuss my project requirements.`;
+    
+    // Send to WhatsApp
+    const whatsappUrl = `https://wa.me/917219370997?text=${encodeURIComponent(message)}`;
+    window.open(whatsappUrl, '_blank');
+    
+    // Email the data (in real implementation, this would go to your backend)
+    const emailSubject = `New Hospitality Setup Inquiry - ${data.name}`;
+    const emailBody = message.replace(/\n/g, '%0D%0A');
+    const emailUrl = `mailto:horecacrafthospitality@gmail.com?subject=${encodeURIComponent(emailSubject)}&body=${emailBody}`;
+    
+    // Show success message
+    document.getElementById('setup-form').style.display = 'none';
+    document.getElementById('success-message').classList.remove('hidden');
+  });
+  
+  // FAQ functionality
+  document.querySelectorAll('.faq-trigger').forEach(trigger => {
+    trigger.addEventListener('click', function() {
+      const content = this.nextElementSibling;
+      const icon = this.querySelector('.faq-icon');
+      
+      // Close other FAQs
+      document.querySelectorAll('.faq-content').forEach(item => {
+        if (item !== content) {
+          item.classList.add('hidden');
+          item.previousElementSibling.querySelector('.faq-icon').style.transform = 'rotate(0deg)';
+        }
+      });
+      
+      // Toggle current FAQ
+      content.classList.toggle('hidden');
+      const isOpen = !content.classList.contains('hidden');
+      icon.style.transform = isOpen ? 'rotate(180deg)' : 'rotate(0deg)';
+    });
+  });
+</script>

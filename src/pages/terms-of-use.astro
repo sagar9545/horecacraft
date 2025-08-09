@@ -1,0 +1,272 @@
+---
+import Layout from '../layouts/Layout.astro';
+
+const title = "Terms of Use | HorecaCraft Service Terms";
+const description = "Terms & conditions for using HorecaCraft's hospitality setup services & website. Complete service terms & legal information.";
+
+const breadcrumbSchema = JSON.stringify({
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://horecacraft.in"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Terms of Use",
+      "item": "https://horecacraft.in/terms-of-use"
+    }
+  ]
+});
+
+const termsSchema = JSON.stringify({
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "name": "Terms of Use",
+  "description": "Terms and conditions for HorecaCraft services",
+  "publisher": {
+    "@type": "Organization",
+    "name": "HorecaCraft"
+  }
+});
+---
+
+<Layout title={title} description={description} schema={`${breadcrumbSchema},${termsSchema}`} canonical="https://horecacraft.in/terms-of-use">
+  <!-- Hero Section -->
+  <section class="pt-20 pb-16 bg-gradient-to-br from-rich-black via-gray-900 to-rich-black relative overflow-hidden">
+    <div class="absolute inset-0 opacity-20">
+      <div class="absolute top-1/4 left-1/4 w-96 h-96 bg-deep-red rounded-full filter blur-3xl animate-pulse-slow"></div>
+      <div class="absolute bottom-1/4 right-1/4 w-96 h-96 bg-blue-500 rounded-full filter blur-3xl animate-pulse-slow" style="animation-delay: 1s;"></div>
+    </div>
+    
+    <div class="relative z-10 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <div class="scroll-animate">
+        <h1 class="text-4xl md:text-5xl font-bold text-white mb-6 leading-tight">
+          Terms of <span class="text-transparent bg-clip-text bg-gradient-to-r from-deep-red to-red-400">Use</span>
+        </h1>
+        
+        <p class="text-xl text-gray-300 mb-8">
+          Terms and conditions governing the use of HorecaCraft services and website
+        </p>
+        
+        <div class="inline-flex items-center bg-white/10 backdrop-blur-md rounded-full px-6 py-3">
+          <svg class="w-5 h-5 text-white mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path>
+          </svg>
+          <span class="text-white font-semibold">Effective Date: January 1, 2025</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Terms Content -->
+  <section class="py-20 bg-white">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="prose prose-lg max-w-none">
+        <!-- Introduction -->
+        <div class="mb-12 scroll-animate">
+          <h2 class="text-3xl font-bold text-rich-black mb-6">Agreement to Terms</h2>
+          <p class="text-gray-600 leading-relaxed mb-6">
+            Welcome to HorecaCraft. These Terms of Use ("Terms") govern your use of our website located at <a href="https://horecacraft.in" class="text-deep-red hover:underline">horecacraft.in</a> and our hospitality setup services. By accessing our website or engaging our services, you agree to be bound by these Terms and our Privacy Policy.
+          </p>
+          <p class="text-gray-600 leading-relaxed">
+            If you do not agree with any part of these Terms, you must not use our website or services. We reserve the right to modify these Terms at any time, and your continued use constitutes acceptance of any changes.
+          </p>
+        </div>
+
+        <!-- Services Description -->
+        <div class="mb-12 scroll-animate">
+          <h2 class="text-3xl font-bold text-rich-black mb-6">Our Services</h2>
+          <p class="text-gray-600 leading-relaxed mb-6">
+            HorecaCraft provides comprehensive hospitality setup services including but not limited to:
+          </p>
+          <ul class="list-disc list-inside text-gray-600 mb-6 space-y-2">
+            <li>Feasibility planning and business strategy development</li>
+            <li>Licensing, compliance, and regulatory assistance</li>
+            <li>Vendor sourcing and equipment procurement</li>
+            <li>Kitchen, bar, and interior design and setup</li>
+            <li>Staff hiring, training, and SOP development</li>
+            <li>Menu planning and brand identity creation</li>
+            <li>Launch support and ongoing operations guidance</li>
+            <li>Renovation, rebranding, and expansion services</li>
+          </ul>
+          <p class="text-gray-600 leading-relaxed">
+            Our services are primarily focused on the Indian hospitality market, with particular expertise in Goa and other major hospitality destinations across India.
+          </p>
+        </div>
+
+        <!-- User Responsibilities -->
+        <div class="mb-12 scroll-animate">
+          <h2 class="text-3xl font-bold text-rich-black mb-6">User Responsibilities</h2>
+          <p class="text-gray-600 leading-relaxed mb-6">
+            When using our website and services, you agree to:
+          </p>
+          <ul class="list-disc list-inside text-gray-600 mb-6 space-y-2">
+            <li>Provide accurate, current, and complete information about yourself and your business</li>
+            <li>Maintain the security of your account credentials and contact information</li>
+            <li>Use our services only for lawful purposes and in accordance with applicable laws</li>
+            <li>Respect intellectual property rights and not reproduce our content without permission</li>
+            <li>Not interfere with or disrupt our website or services</li>
+            <li>Comply with all licensing and regulatory requirements for your hospitality business</li>
+            <li>Make timely payments for services as agreed in our service contracts</li>
+          </ul>
+        </div>
+
+        <!-- Intellectual Property -->
+        <div class="mb-12 scroll-animate">
+          <h2 class="text-3xl font-bold text-rich-black mb-6">Intellectual Property Rights</h2>
+          <p class="text-gray-600 leading-relaxed mb-6">
+            The HorecaCraft website and all its content, including but not limited to text, graphics, logos, images, software, and design elements, are owned by HorecaCraft or our licensors and are protected by Indian and international copyright, trademark, and other intellectual property laws.
+          </p>
+          
+          <h3 class="text-2xl font-semibold text-rich-black mb-4">Our Rights</h3>
+          <p class="text-gray-600 leading-relaxed mb-6">
+            You may not reproduce, distribute, modify, create derivative works from, publicly display, or commercially exploit any content from our website without our express written permission. The HorecaCraft name, logo, and all related marks are trademarks of HorecaCraft.
+          </p>
+
+          <h3 class="text-2xl font-semibold text-rich-black mb-4">Your Content</h3>
+          <p class="text-gray-600 leading-relaxed mb-6">
+            When you submit information, feedback, or content to us, you grant HorecaCraft a non-exclusive, royalty-free license to use, reproduce, and display such content for business purposes, including marketing our services and improving our offerings.
+          </p>
+        </div>
+
+        <!-- Service Terms -->
+        <div class="mb-12 scroll-animate">
+          <h2 class="text-3xl font-bold text-rich-black mb-6">Service Terms and Conditions</h2>
+          
+          <h3 class="text-2xl font-semibold text-rich-black mb-4">Service Agreements</h3>
+          <p class="text-gray-600 leading-relaxed mb-6">
+            Specific terms for our hospitality setup services will be outlined in separate service agreements or contracts. These Terms of Use supplement but do not replace those specific agreements. In case of conflict, the specific service agreement will prevail.
+          </p>
+
+          <h3 class="text-2xl font-semibold text-rich-black mb-4">Project Timelines</h3>
+          <p class="text-gray-600 leading-relaxed mb-6">
+            While we strive to meet projected timelines, project completion dates are estimates and may be affected by factors beyond our control, including regulatory approvals, vendor availability, client decisions, and unforeseen circumstances. We will communicate any delays promptly and work to minimize their impact.
+          </p>
+
+          <h3 class="text-2xl font-semibold text-rich-black mb-4">Third-Party Vendors</h3>
+          <p class="text-gray-600 leading-relaxed mb-6">
+            We work with a network of verified vendors and service providers. While we carefully vet our vendor partners, we are not responsible for their individual performance, quality, or compliance. Separate agreements may exist between you and these vendors.
+          </p>
+        </div>
+
+        <!-- Payment Terms -->
+        <div class="mb-12 scroll-animate">
+          <h2 class="text-3xl font-bold text-rich-black mb-6">Payment and Fees</h2>
+          <p class="text-gray-600 leading-relaxed mb-6">
+            Payment terms for our services will be specified in individual service agreements. Generally:
+          </p>
+          <ul class="list-disc list-inside text-gray-600 mb-6 space-y-2">
+            <li>Fees are typically structured in phases aligned with project milestones</li>
+            <li>Payment is due as specified in the service agreement</li>
+            <li>Late payments may incur additional charges as outlined in the agreement</li>
+            <li>All fees are exclusive of applicable taxes unless otherwise stated</li>
+            <li>Refund policies are specified in individual service agreements</li>
+          </ul>
+        </div>
+
+        <!-- Disclaimers -->
+        <div class="mb-12 scroll-animate">
+          <h2 class="text-3xl font-bold text-rich-black mb-6">Disclaimers and Limitations</h2>
+          
+          <h3 class="text-2xl font-semibold text-rich-black mb-4">Service Disclaimer</h3>
+          <p class="text-gray-600 leading-relaxed mb-6">
+            While we strive to provide high-quality services, we cannot guarantee specific business outcomes, profitability, or success of your hospitality venture. Market conditions, competition, management decisions, and other factors beyond our control affect business performance.
+          </p>
+
+          <h3 class="text-2xl font-semibold text-rich-black mb-4">Regulatory Compliance</h3>
+          <p class="text-gray-600 leading-relaxed mb-6">
+            We assist with licensing and compliance processes, but regulations may change, and approval is ultimately at the discretion of relevant authorities. We are not responsible for regulatory changes or approval delays beyond our reasonable control.
+          </p>
+
+          <h3 class="text-2xl font-semibold text-rich-black mb-4">Website Availability</h3>
+          <p class="text-gray-600 leading-relaxed mb-6">
+            We strive to maintain website availability but cannot guarantee uninterrupted access. We may temporarily suspend access for maintenance, updates, or technical issues without prior notice.
+          </p>
+        </div>
+
+        <!-- Limitation of Liability -->
+        <div class="mb-12 scroll-animate">
+          <h2 class="text-3xl font-bold text-rich-black mb-6">Limitation of Liability</h2>
+          <p class="text-gray-600 leading-relaxed mb-6">
+            To the maximum extent permitted by law, HorecaCraft's liability for any claims arising from our services or website use is limited to the amount paid by you for the specific service giving rise to the claim. We are not liable for:
+          </p>
+          <ul class="list-disc list-inside text-gray-600 mb-6 space-y-2">
+            <li>Indirect, incidental, special, or consequential damages</li>
+            <li>Loss of profits, revenue, or business opportunities</li>
+            <li>Business interruption or loss of data</li>
+            <li>Actions or omissions of third-party vendors or service providers</li>
+            <li>Regulatory changes or approval delays beyond our control</li>
+          </ul>
+        </div>
+
+        <!-- Indemnification -->
+        <div class="mb-12 scroll-animate">
+          <h2 class="text-3xl font-bold text-rich-black mb-6">Indemnification</h2>
+          <p class="text-gray-600 leading-relaxed mb-6">
+            You agree to indemnify and hold HorecaCraft harmless from any claims, damages, losses, or expenses arising from:
+          </p>
+          <ul class="list-disc list-inside text-gray-600 mb-6 space-y-2">
+            <li>Your use of our website or services</li>
+            <li>Your violation of these Terms or applicable laws</li>
+            <li>Your business operations and compliance with regulations</li>
+            <li>Any content you provide to us</li>
+            <li>Your relationships with third-party vendors or customers</li>
+          </ul>
+        </div>
+
+        <!-- Termination -->
+        <div class="mb-12 scroll-animate">
+          <h2 class="text-3xl font-bold text-rich-black mb-6">Termination</h2>
+          <p class="text-gray-600 leading-relaxed mb-6">
+            We may terminate or suspend your access to our website or services immediately, without prior notice, if you breach these Terms or engage in conduct that we deem harmful to our business or other users.
+          </p>
+          <p class="text-gray-600 leading-relaxed mb-6">
+            You may terminate your use of our services at any time, subject to the terms of any specific service agreements. Termination does not relieve you of payment obligations for services already provided.
+          </p>
+        </div>
+
+        <!-- Governing Law -->
+        <div class="mb-12 scroll-animate">
+          <h2 class="text-3xl font-bold text-rich-black mb-6">Governing Law and Jurisdiction</h2>
+          <p class="text-gray-600 leading-relaxed mb-6">
+            These Terms are governed by the laws of India. Any disputes arising from these Terms or our services will be subject to the exclusive jurisdiction of the courts in Goa, India.
+          </p>
+          <p class="text-gray-600 leading-relaxed mb-6">
+            We encourage resolving disputes through direct communication and, if necessary, mediation before pursuing legal action.
+          </p>
+        </div>
+
+        <!-- Contact Information -->
+        <div class="mb-12 scroll-animate">
+          <h2 class="text-3xl font-bold text-rich-black mb-6">Contact Information</h2>
+          <p class="text-gray-600 leading-relaxed mb-6">
+            If you have questions about these Terms of Use, please contact us:
+          </p>
+          <div class="bg-gray-50 rounded-xl p-6">
+            <ul class="space-y-3 text-gray-600">
+              <li><strong>Email:</strong> <a href="mailto:info@horecacraft.in" class="text-deep-red hover:underline">info[at]horecacraft.in</a></li>
+              <li><strong>WhatsApp:</strong> <a href="https://wa.me/917219370997" target="_blank" rel="noopener" class="text-deep-red hover:underline">+91 7219370997</a></li>
+              <li><strong>Address:</strong> Anjuna, Goa, India</li>
+              <li><strong>Website:</strong> <a href="https://horecacraft.in" class="text-deep-red hover:underline">horecacraft.in</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Related Links -->
+        <div class="text-center scroll-animate">
+          <h3 class="text-xl font-bold text-rich-black mb-6">Related Information</h3>
+          <div class="flex flex-wrap justify-center gap-4">
+            <a href="/privacy-policy" class="bg-gray-100 text-gray-700 px-6 py-3 rounded-full hover:bg-gray-200 transition-colors">Privacy Policy</a>
+            <a href="/start-setup" class="bg-gray-100 text-gray-700 px-6 py-3 rounded-full hover:bg-gray-200 transition-colors">Contact Us</a>
+            <a href="/vendor-onboarding" class="bg-deep-red text-white px-6 py-3 rounded-full hover:bg-red-700 transition-colors">Join as Vendor</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</Layout>
